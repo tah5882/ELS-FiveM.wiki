@@ -1,7 +1,7 @@
 # これはなんですか？
 FiveM用ELSと[WM-ServerSirens](https://github.com/Walsheyy/WMServerSirens)を組み合わせたものです
 
-これを導入すると公文を変更する必要がなく、簡単にでサーバーサイドでサイレン音を制御できます
+これを導入すると構文を変更する必要がなく、簡単にでサーバーサイドでサイレン音を制御できます
 
 ### 前提条件
 - [WM-ServerSiren](https://github.com/Walsheyy/WMServerSirens)
