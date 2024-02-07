@@ -3,6 +3,7 @@
 
 Please make the file name of the siren who wants to ring the "CHANGE ME" part of this
 Introduced by WM-ServerSirens
+Be sure to capitalize the siren name
 
 Repeat this with SrnTorn1-3.
 SrnTorn4 does not work
