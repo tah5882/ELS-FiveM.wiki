@@ -3,7 +3,7 @@ FiveM用ELSと[WM-ServerSirens](https://github.com/Walsheyy/WMServerSirens)を�
 
 これを導入すると構文を変更する必要がなく、簡単にでサーバーサイドでサイレン音を制御できます
 
-### 前提条件
+### 必要条件
 - [WM-ServerSiren](https://github.com/Walsheyy/WMServerSirens)
 - ELS対応車両と`車両名.xml`
 
